@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+db.sqlite3
+token.pickle
+credentials.json
+.env
+*.env
